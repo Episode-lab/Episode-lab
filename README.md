@@ -1,9 +1,10 @@
 # Episode Lab
 
 [![Site](https://img.shields.io/badge/site-episode--lab.github.io-E8761F)](https://episode-lab.github.io)
-![Projects: 4](https://img.shields.io/badge/projects-4-2d2d2d)
+![Projects: 6](https://img.shields.io/badge/projects-6-2d2d2d)
 ![Licenses: MIT | MPL-2.0](https://img.shields.io/badge/licenses-MIT_%7C_MPL--2.0-brightgreen)
-![Languages: EN | RU](https://img.shields.io/badge/languages-EN_%7C_RU-blue)
+![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
+![Docs: EN | RU](https://img.shields.io/badge/docs-EN_%7C_RU-blue)
 
 **Episode Lab is a software design bureau.** We write software, free and paid: a Chrome extension for AI chats, IPTV players for Android and Mac, indicators for TradingView, a SaaS trading terminal and a Polymarket dashboard. Some projects are open: we invite developers to help us improve them.
 
