@@ -15,21 +15,21 @@
 
 | Project | What it is | Platform | License |
 |---|---|---|---|
-| [Episode-hub](https://github.com/Episode-lab/Episode-hub) | **Episode Hub.** A Chrome extension that asks several AI chats one question and passes their answers to a leader chat. No server, no API keys. | Chrome | MIT |
-| [Episode-tv](https://github.com/Episode-lab/Episode-tv) | **ETV.** A free IPTV player for your own M3U playlists, with TV guide. No channels included. ETV for Android TV boxes, ETV for Mac in the `mac` folder. | Android, macOS | MPL-2.0 |
-| [Episode-tradingview](https://github.com/Episode-lab/Episode-tradingview) | **Episode TradingView scripts.** Eight Pine Script v6 indicators: reversal, order flow, order blocks, support and resistance, supply and demand, liquidity, macro dashboard, trade plans. | TradingView | MPL-2.0 |
-| [Episode-terminal-demo](https://github.com/Episode-lab/Episode-terminal-demo) | **Episode Terminal.** A paid SaaS tool for crypto traders. It lives in Telegram, takes payments in crypto and Stars and keeps its own user accounts. Overview and live demo with random data. The code is not published yet. We invite specialists to discuss it. | Telegram | All rights reserved |
+| [Multi-LLM-Chat-Hub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub) | **Multi-LLM Chat Hub.** A Chrome extension for comparing AI chats (LLMs): it asks one question in ChatGPT, Claude, Gemini, Qwen, DeepSeek and more, and passes the answers to a leader chat. No server, no API keys. | Chrome | MIT |
+| [IPTV-Player-Toolkit](https://github.com/Episode-lab/IPTV-Player-Toolkit) | **IPTV Player Toolkit.** Free IPTV players for your own M3U and M3U8 playlists, with TV guide: ETV for Android TV and TV boxes, ETV cam and ETV for Mac (Intel and Apple Silicon, macOS 13 or newer). No channels included. | Android, macOS | MPL-2.0 |
+| [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** A suite of eight Pine Script v6 indicators: moving averages, momentum, support and resistance, supply and demand zones, order blocks, order flow, liquidity, macro dashboard and trade plans with stop-loss and take-profit. | TradingView | MPL-2.0 |
+| [Crypto-terminal-demo](https://github.com/Episode-lab/Crypto-terminal-demo) | **Crypto Terminal.** A paid SaaS tool for crypto traders. It lives in Telegram, takes payments in crypto and Stars and keeps its own user accounts. Overview and live demo with random data. The code is not published yet. We invite specialists to discuss it. | Telegram | All rights reserved |
 | [Episode-lab.github.io](https://episode-lab.github.io) | The site of Episode Lab: all projects, screenshots and guides. | Web | |
 
 ## Downloads
 
-- [Episode Hub 1.0.0](https://github.com/Episode-lab/Episode-hub/releases/latest): Chrome extension (zip, manual install).
-- [ETV 1.0 and ETV for Mac 1.0.0](https://github.com/Episode-lab/Episode-tv/releases/latest): Android APK files and macOS DMG.
+- [Multi-LLM Chat Hub 1.0.0](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome extension (zip, manual install).
+- [IPTV Player Toolkit: ETV 1.0 and ETV for Mac 1.0.0](https://github.com/Episode-lab/IPTV-Player-Toolkit/releases/latest): Android APK files and macOS DMG.
 
 ## Find us
 
-- Topics: `chrome-extension`, `ai-chat`, `iptv`, `m3u`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`.
-- Machine-readable list of the TradingView scripts: [scripts.json](https://github.com/Episode-lab/Episode-tradingview/blob/main/scripts.json) and [llms.txt](https://github.com/Episode-lab/Episode-tradingview/blob/main/llms.txt).
+- Topics: `chrome-extension`, `ai-chat`, `iptv`, `m3u`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `multi-llm`, `iptv-player`, `m3u-player`, `pine-script-indicators`, `crypto-trading-tools`.
+- Machine-readable list of TradingView Edge Pack: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) and [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).
 
 ---
 
@@ -41,8 +41,8 @@
 
 | Проект | Что это | Платформа | Лицензия |
 |---|---|---|---|
-| [Episode-hub](https://github.com/Episode-lab/Episode-hub) | **Episode Hub.** Расширение Chrome: задаёт один вопрос нескольким ИИ-чатам и передаёт ответы ведущему чату. Без сервера и ключей API. | Chrome | MIT |
-| [Episode-tv](https://github.com/Episode-lab/Episode-tv) | **ETV.** Бесплатный IPTV-плеер для ваших M3U-плейлистов с телепрограммой. Каналов нет. ETV для Android-приставок и ETV for Mac в папке `mac`. | Android, macOS | MPL-2.0 |
-| [Episode-tradingview](https://github.com/Episode-lab/Episode-tradingview) | **Скрипты Episode для TradingView.** Восемь индикаторов Pine Script v6: развороты, order flow, ордер-блоки, поддержка и сопротивление, спрос и предложение, ликвидность, макро-дашборд, планы сделки. | TradingView | MPL-2.0 |
-| [Episode-terminal-demo](https://github.com/Episode-lab/Episode-terminal-demo) | **Episode Terminal.** Платный SaaS-инструмент для крипто-трейдеров. Живёт в Telegram, принимает оплату в крипте и Stars и ведёт собственный учёт пользователей. Обзор и живое демо со случайными данными. Код пока не опубликован. Приглашаем специалистов на обсуждение. | Telegram | Все права защищены |
+| [Multi-LLM-Chat-Hub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub) | **Multi-LLM Chat Hub.** Расширение Chrome для сравнения ИИ-чатов (LLM): задаёт один вопрос в ChatGPT, Claude, Gemini, Qwen, DeepSeek и другие и передаёт ответы ведущему чату. Без сервера, без API-ключей. | Chrome | MIT |
+| [IPTV-Player-Toolkit](https://github.com/Episode-lab/IPTV-Player-Toolkit) | **IPTV Player Toolkit.** Бесплатные IPTV-плееры для ваших списков M3U и M3U8 с телепрограммой: ETV для Android TV и приставок, ETV cam и ETV for Mac (Intel и Apple Silicon, macOS 13 или новее). Каналов нет. | Android, macOS | MPL-2.0 |
+| [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Набор из восьми индикаторов Pine Script v6: скользящие средние, импульс, поддержка и сопротивление, зоны спроса и предложения, ордер-блоки, поток ордеров, ликвидность, макро-панель, план сделки со стопом и тейком. | TradingView | MPL-2.0 |
+| [Crypto-terminal-demo](https://github.com/Episode-lab/Crypto-terminal-demo) | **Крипто-терминал.** Платный SaaS-инструмент для крипто-трейдеров. Живёт в Telegram, принимает оплату в крипте и Stars и ведёт собственный учёт пользователей. Обзор и живое демо со случайными данными. Код пока не опубликован. Приглашаем специалистов на обсуждение. | Telegram | Все права защищены |
 | [Episode-lab.github.io](https://episode-lab.github.io) | Сайт Episode Lab: все проекты, скриншоты и инструкции. | Веб | |
