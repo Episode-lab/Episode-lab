@@ -6,7 +6,7 @@
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
 ![Docs: EN | RU](https://img.shields.io/badge/docs-EN_%7C_RU-blue)
 
-**Episode Lab is a software design bureau.** We write software, free and paid: a Chrome extension for AI chats, IPTV players for Android and Mac, indicators for TradingView, a SaaS trading terminal, a Polymarket dashboard and a Telegram bot with trading strategies for Polymarket. This GitHub account is our showcase: here we publish our projects for clients and colleagues. Some projects are open: we invite developers to help us improve them.
+**Episode Lab is a software design bureau.** We build software for business and for people: automation for logistics and transport, server software for CPU and GPU infrastructure, trading tools and media players. This account is our showcase: it shows a small part of our work, for clients and colleagues. Some projects are open: we invite developers to help us improve them.
 
 [Русская версия ниже](#episode-lab-ru) · [Site](https://episode-lab.github.io)
 
@@ -38,7 +38,7 @@
 
 # Episode Lab (RU)
 
-**Episode Lab — конструкторское бюро программного обеспечения.** Мы пишем софт, бесплатный и платный: расширение Chrome для ИИ-чатов, IPTV-плееры для Android и Mac, индикаторы для TradingView, SaaS-терминал для трейдеров, дашборд для Polymarket и Telegram-бот со стратегиями для Polymarket. Этот аккаунт GitHub — наша витрина: здесь мы публикуем проекты для клиентов и коллег. Часть проектов открыта: мы приглашаем разработчиков помочь нам их доработать.
+**Episode Lab — конструкторское бюро программного обеспечения.** Мы создаём софт для бизнеса и для людей: автоматизацию логистики и транспорта, серверное ПО для CPU- и GPU-инфраструктуры, инструменты для трейдеров и медиаплееры. Этот аккаунт — витрина: здесь лишь часть наших работ, для клиентов и коллег. Часть проектов открыта: мы приглашаем разработчиков помочь нам их доработать.
 
 > **Отказ от ответственности.** Это эксперименты. Они опубликованы для ознакомления и личного некоммерческого использования, как есть и без гарантий. Вы используете их на свой риск и сами отвечаете за то, как их используете. Скрипты TradingView не являются финансовой рекомендацией.
 
