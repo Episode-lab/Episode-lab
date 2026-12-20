@@ -31,7 +31,7 @@
 
 ## Find us
 
-- Topics: `chrome-extension`, `ai-chat`, `iptv`, `m3u`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `multi-llm`, `iptv-player`, `m3u-player`, `pine-script-indicators`, `crypto-trading-tools`.
+- Topics: `chrome-extension`, `ai-chat`, `iptv`, `m3u`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `multi-llm`, `iptv-player`, `m3u-player`, `pine-script-indicators`, `crypto-trading-tools`, `polymarket`, `polymarket-bot`, `polymarket-trading-bot`, `polymarket-telegram-bot`, `polymarket-strategies`, `autobot`, `btc-up-or-down`, `prediction-markets`, `telegram-bot`, `trading-bot`, `backtesting`, `saas`.
 - Machine-readable list of TradingView Edge Pack: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) and [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).
 
 ---
