@@ -27,7 +27,7 @@
 ## Downloads
 
 - [Multi-LLM Chat Hub 1.0.0](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome extension (zip, manual install).
-- [IPTV Player Toolkit: ETV 1.0 and ETV for Mac 1.0.0](https://github.com/Episode-lab/IPTV-Player-Toolkit/releases/latest): Android APK files and macOS DMG.
+- [IPTV Player Toolkit: ETV 1.1 and ETV for Mac 1.1.0](https://github.com/Episode-lab/IPTV-Player-Toolkit/releases/latest): Android APK files and macOS DMG.
 
 ## Find us
 
