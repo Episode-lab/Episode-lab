@@ -27,7 +27,7 @@
 ## Downloads
 
 - [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): release notes with screenshots; the [frozen demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) opens in the browser, nothing to install.
-- [Multi-LLM Chat Hub 1.0.0](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome extension (zip, manual install).
+- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome extension (zip, manual install).
 - [Episode IPTV Player: Episode IPTV 1.2 and Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android APK files and macOS DMG.
 
 ## Find us
