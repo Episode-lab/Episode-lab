@@ -31,7 +31,7 @@
 | Proje | Nedir | Platform | Lisans |
 |---|---|---|---|
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Sekiz Pine Script v6 indikatöründen oluşan bir set: hareketli ortalamalar, momentum, destek ve direnç, arz ve talep bölgeleri, emir blokları, emir akışı, likidite, makro gösterge paneli ve stop-loss ile take-profit içeren işlem planları. | TradingView | MPL-2.0 |
-| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** Polymarket BTC Up or Down 5 dakikalık turları için görsel bir gösterge paneli. Bybit, Binance ve OKX fiyatlarını Polymarket ile karşılaştırır; mumları, destek ve direnç bölgelerini, Polymarket emir defterini, borsaların emir defterlerini ve bir sinyal günlüğünü gösterir. Araştırma projesidir, hiçbir şey satılmaz. Dondurulmuş demo. Yalnızca veri gösterir ve emir vermez. Mantık özel bir depoda tutulur. İş birliği için bize yazın. | Polymarket, Go, Web, VPS | Demo açık, mantık kapalı |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Polymarket BTC Up or Down 5 dakikalık turları için görsel bir gösterge paneli. Bybit, Binance ve OKX fiyatlarını Polymarket ile karşılaştırır; mumları, destek ve direnç bölgelerini, Polymarket emir defterini, borsaların emir defterlerini ve bir sinyal günlüğünü gösterir. Araştırma projesidir, hiçbir şey satılmaz. Dondurulmuş demo. Yalnızca veri gösterir ve emir vermez. Mantık özel bir depoda tutulur. İş birliği için bize yazın. | Polymarket, Go, Web, VPS | Demo açık, mantık kapalı |
 
 ### Geliştirme aşamasında
 
@@ -47,7 +47,7 @@ Açık projelerin tam kaynak kodu kendi depolarındadır. Her sürüm, içinde n
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome uzantısı (zip, elle kurulum).
 - [Episode IPTV Player: Episode IPTV 1.2 ve Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android için APK dosyaları ve macOS için DMG.
-- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): ekran görüntülü sürüm notları; [dondurulmuş demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) tarayıcıda açılır, kurulacak bir şey yoktur.
+- [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): ekran görüntülü sürüm notları; [dondurulmuş demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) tarayıcıda açılır, kurulacak bir şey yoktur.
 
 ## Bizi bulun
 

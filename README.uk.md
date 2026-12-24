@@ -31,7 +31,7 @@
 | Проєкт | Що це | Платформа | Ліцензія |
 |---|---|---|---|
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Набір із восьми індикаторів Pine Script v6: ковзні середні, імпульс, підтримка й опір, зони попиту та пропозиції, ордер-блоки, потік ордерів, ліквідність, макропанель, план угоди зі стоп-лосом і тейк-профітом. | TradingView | MPL-2.0 |
-| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** Візуальний дашборд для 5-хвилинних раундів Polymarket BTC Up or Down. Порівнює ціни Bybit, Binance та OKX із Polymarket і показує свічки, зони підтримки й опору, книгу ордерів Polymarket, біржові книги ордерів і журнал сигналів. Дослідницький проєкт, нічого не продається. Заморожене демо. Лише показує дані, ордерів не виставляє. Логіка лежить у закритому репозиторії. Щодо співпраці пишіть нам. | Polymarket, Go, Web, VPS | Демо відкрите, логіка закрита |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Візуальний дашборд для 5-хвилинних раундів Polymarket BTC Up or Down. Порівнює ціни Bybit, Binance та OKX із Polymarket і показує свічки, зони підтримки й опору, книгу ордерів Polymarket, біржові книги ордерів і журнал сигналів. Дослідницький проєкт, нічого не продається. Заморожене демо. Лише показує дані, ордерів не виставляє. Логіка лежить у закритому репозиторії. Щодо співпраці пишіть нам. | Polymarket, Go, Web, VPS | Демо відкрите, логіка закрита |
 
 ### У розробці
 
@@ -47,7 +47,7 @@
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): розширення Chrome (zip, встановлення вручну).
 - [Episode IPTV Player: Episode IPTV 1.2 і Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): файли APK для Android і DMG для macOS.
-- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): опис релізу зі знімками екрана; [заморожене демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) відкривається в браузері, встановлювати нічого не потрібно.
+- [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): опис релізу зі знімками екрана; [заморожене демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) відкривається в браузері, встановлювати нічого не потрібно.
 
 ## Як нас знайти
 

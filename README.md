@@ -31,7 +31,7 @@
 | Project | What it is | Platform | License |
 |---|---|---|---|
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** A suite of eight Pine Script v6 indicators: moving averages, momentum, support and resistance, supply and demand zones, order blocks, order flow, liquidity, macro dashboard and trade plans with stop-loss and take-profit. | TradingView | MPL-2.0 |
-| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** A visual dashboard for Polymarket BTC Up or Down 5-minute rounds. It compares Bybit, Binance and OKX prices with Polymarket and shows candles, support and resistance zones, the Polymarket order book, exchange order books and a signals log. Research project, nothing is sold. Frozen demo. It shows data only and places no orders. The logic is in a private repository. Write to us to collaborate. | Polymarket, Go, Web, VPS | Demo open, logic closed |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** A visual dashboard for Polymarket BTC Up or Down 5-minute rounds. It compares Bybit, Binance and OKX prices with Polymarket and shows candles, support and resistance zones, the Polymarket order book, exchange order books and a signals log. Research project, nothing is sold. Frozen demo. It shows data only and places no orders. The logic is in a private repository. Write to us to collaborate. | Polymarket, Go, Web, VPS | Demo open, logic closed |
 
 ### In development
 
@@ -47,7 +47,7 @@ The open projects have full source code in their repositories. Each release list
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome extension (zip, manual install).
 - [Episode IPTV Player: Episode IPTV 1.2 and Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android APK files and macOS DMG.
-- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): release notes with screenshots; the [frozen demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) opens in the browser, nothing to install.
+- [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): release notes with screenshots; the [frozen demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) opens in the browser, nothing to install.
 
 ## Find us
 

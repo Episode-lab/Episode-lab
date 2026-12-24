@@ -31,7 +31,7 @@
 | Projekt | Was es ist | Plattform | Lizenz |
 |---|---|---|---|
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Eine Sammlung von acht Indikatoren in Pine Script v6: gleitende Durchschnitte, Momentum, Unterstützung und Widerstand, Angebots- und Nachfragezonen, Orderblöcke, Orderflow, Liquidität, Makro-Dashboard und Handelspläne mit Stop-Loss und Take-Profit. | TradingView | MPL-2.0 |
-| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** Ein visuelles Dashboard für die 5-Minuten-Runden BTC Up or Down auf Polymarket. Es vergleicht die Preise von Bybit, Binance und OKX mit Polymarket und zeigt Kerzen, Unterstützungs- und Widerstandszonen, das Orderbuch von Polymarket, die Orderbücher der Börsen und ein Signalprotokoll. Forschungsprojekt, es wird nichts verkauft. Eingefrorene Demo. Sie zeigt nur Daten an und platziert keine Orders. Die Logik liegt in einem privaten Repository. Schreiben Sie uns, wenn Sie zusammenarbeiten möchten. | Polymarket, Go, Web, VPS | Demo offen, Logik geschlossen |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Ein visuelles Dashboard für die 5-Minuten-Runden BTC Up or Down auf Polymarket. Es vergleicht die Preise von Bybit, Binance und OKX mit Polymarket und zeigt Kerzen, Unterstützungs- und Widerstandszonen, das Orderbuch von Polymarket, die Orderbücher der Börsen und ein Signalprotokoll. Forschungsprojekt, es wird nichts verkauft. Eingefrorene Demo. Sie zeigt nur Daten an und platziert keine Orders. Die Logik liegt in einem privaten Repository. Schreiben Sie uns, wenn Sie zusammenarbeiten möchten. | Polymarket, Go, Web, VPS | Demo offen, Logik geschlossen |
 
 ### In Entwicklung
 
@@ -47,7 +47,7 @@ Der vollständige Quellcode der offenen Projekte liegt in ihren Repositories. Je
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome-Erweiterung (zip, manuelle Installation).
 - [Episode IPTV Player: Episode IPTV 1.2 und Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): APK-Dateien für Android und DMG für macOS.
-- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): Versionshinweise mit Screenshots; die [eingefrorene Demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) öffnet sich im Browser, keine Installation nötig.
+- [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): Versionshinweise mit Screenshots; die [eingefrorene Demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) öffnet sich im Browser, keine Installation nötig.
 
 ## So finden Sie uns
 
