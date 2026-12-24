@@ -1,0 +1,50 @@
+# Episode Lab
+
+[![Site](https://img.shields.io/badge/site-episode--lab.github.io-E8761F)](https://episode-lab.github.io)
+![Projects: 6](https://img.shields.io/badge/projects-6-2d2d2d)
+![Licenses: MIT | MPL-2.0](https://img.shields.io/badge/licenses-MIT_%7C_MPL--2.0-brightgreen)
+![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
+![Docs: EN | RU](https://img.shields.io/badge/docs-EN_%7C_RU-blue)
+
+**Episode Lab — небольшая независимая лаборатория программ.** Мы делаем открытые инструменты на каждый день: хаб для ИИ-чатов, IPTV-плееры для приставок и Mac, графики рыночных данных. Код открытых проектов лежит здесь: читайте, собирайте, улучшайте.
+
+[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · **Русский** · [Сайт](https://episode-lab.github.io)
+
+> **Отказ от ответственности.** Это открытые проекты. Они опубликованы как есть и без гарантий, для ознакомления и личного некоммерческого использования. Вы используете их на свой риск и сами отвечаете за то, как их используете. Скрипты TradingView не являются финансовой рекомендацией.
+
+## Проекты
+
+### Инструменты для ИИ
+
+| Проект | Что это | Платформа | Лицензия |
+|---|---|---|---|
+| [Multi-LLM-Chat-Hub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub) | **Multi-LLM Chat Hub.** Расширение Chrome для сравнения ИИ-чатов (LLM): задаёт один вопрос в ChatGPT, Claude, Gemini, Qwen, DeepSeek и другие и передаёт ответы ведущему чату. Без сервера, без API-ключей. | Chrome | MIT |
+
+### Медиаплееры
+
+| Проект | Что это | Платформа | Лицензия |
+|---|---|---|---|
+| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Бесплатные IPTV-плееры для ваших списков M3U и M3U8 с телепрограммой: Episode IPTV для Android TV и приставок, Episode IPTV cam и Episode IPTV for Mac (Intel и Apple Silicon, macOS 13 или новее). Каналов нет. | Android, macOS | MPL-2.0 |
+
+### Рыночные данные и индикаторы
+
+| Проект | Что это | Платформа | Лицензия |
+|---|---|---|---|
+| [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Набор из восьми индикаторов Pine Script v6: скользящие средние, импульс, поддержка и сопротивление, зоны спроса и предложения, ордер-блоки, поток ордеров, ликвидность, макро-панель, план сделки со стопом и тейком. | TradingView | MPL-2.0 |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** Визуальный дашборд для 5-минутных раундов Polymarket «BTC вверх или вниз». Сравнивает цены Bybit, Binance и OKX с Polymarket и показывает свечи, зоны поддержки и сопротивления, стакан Polymarket, биржевые стаканы и журнал сигналов. Исследовательский проект, ничего не продаётся. Замороженное демо. Только показывает данные, ордера не ставит. Логика в закрытом репозитории. Для сотрудничества пишите нам. | Polymarket, Go, Web, VPS | Демо открыто, логика закрыта |
+
+### В разработке
+
+Два закрытых проекта находятся в разработке и здесь не предлагаются: [Polymarket Autopilot Strategies Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) и [Крипто-терминал](https://github.com/Episode-lab/Crypto-terminal-demo). На их страницах — обзор и демо со случайными данными.
+
+Все проекты, скриншоты и инструкции — на сайте: [episode-lab.github.io](https://episode-lab.github.io).
+
+## Проверьте перед установкой
+
+У открытых проектов полный исходный код лежит в репозиториях. В каждом релизе указано, что внутри. Каждый открытый проект можно установить или собрать из исходников по инструкции в README.
+
+## Загрузки
+
+- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): расширение Chrome (zip, установка вручную).
+- [Episode IPTV Player: Episode IPTV 1.2 и Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): файлы APK для Android и DMG для macOS.
+- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): описание релиза со скриншотами; [замороженное демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) открывается в браузере, ставить ничего не нужно.
