@@ -33,9 +33,12 @@
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Sekiz Pine Script v6 indikatöründen oluşan bir set: hareketli ortalamalar, momentum, destek ve direnç, arz ve talep bölgeleri, emir blokları, emir akışı, likidite, makro gösterge paneli ve stop-loss ile take-profit içeren işlem planları. | TradingView | MPL-2.0 |
 | [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Polymarket BTC Up or Down 5 dakikalık turları için görsel bir gösterge paneli. Bybit, Binance ve OKX fiyatlarını Polymarket ile karşılaştırır; mumları, destek ve direnç bölgelerini, Polymarket emir defterini, borsaların emir defterlerini ve bir sinyal günlüğünü gösterir. Araştırma projesidir, hiçbir şey satılmaz. Dondurulmuş demo. Yalnızca veri gösterir ve emir vermez. Mantık özel bir depoda tutulur. İş birliği için bize yazın. | Polymarket, Go, Web, VPS | Demo açık, mantık kapalı |
 
-### Geliştirme aşamasında
+### Kapalı projeler
 
-İki kapalı proje geliştirme aşamasındadır ve burada sunulmaz: [Polymarket Autopilot Strategies Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) ve [Crypto Terminal](https://github.com/Episode-lab/Crypto-terminal-demo). Sayfalarında bir genel bakış ve rastgele verilerle çalışan bir demo bulunur.
+| Proje | Nedir | Platform | Lisans |
+|---|---|---|---|
+| [Crypto-terminal-demo](https://github.com/Episode-lab/Crypto-terminal-demo) | **Crypto Terminal.** Kripto yatırımcıları için çalışan bir SaaS ürünü. Elle grafik analizine harcanan zamanı azaltır: bir ticker ve bir zaman ufku girersiniz, terminal giriş bölgesi, hedefler ve stop içeren hazır bir işlem kurulumu, bir grafik ve bir analiz döndürür. Çok kullanıcılı bir sistem: her kullanıcının kendi kredi bakiyesi vardır. Telegram içinde Mini App olarak çalışır, kurulum gerekmez. Bir topluluğa günlük bot veya zamanlanmış bot olarak entegre edilebilir. Bir analiz aracıdır, finansal tavsiye değildir. [Tarayıcı demosu](https://episode-lab.github.io/Crypto-terminal-demo/) rastgele verilerle çalışır. İş birliği için bize yazın. | Telegram Mini App, Python | Kaynak kodu kapalı, demo açık |
+| [Polymarket-Autopilot-Strategies-Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) | **Polymarket Autopilot Strategies Bot.** Polymarket turları için çok kullanıcılı bir Telegram botu, varsayılan olarak kâğıt modunda. Geliştirme aşamasındadır ve burada sunulmaz. Sayfada bir genel bakış bulunur. | Telegram, Polymarket | Kapalı, geliştirme aşamasında |
 
 Tüm projeler, ekran görüntüleri ve kılavuzlar sitededir: [episode-lab.github.io](https://episode-lab.github.io).
 

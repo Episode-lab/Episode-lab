@@ -33,9 +33,12 @@
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Набор из восьми индикаторов Pine Script v6: скользящие средние, импульс, поддержка и сопротивление, зоны спроса и предложения, ордер-блоки, поток ордеров, ликвидность, макро-панель, план сделки со стопом и тейком. | TradingView | MPL-2.0 |
 | [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Визуальный дашборд для 5-минутных раундов Polymarket «BTC вверх или вниз». Сравнивает цены Bybit, Binance и OKX с Polymarket и показывает свечи, зоны поддержки и сопротивления, стакан Polymarket, биржевые стаканы и журнал сигналов. Исследовательский проект, ничего не продаётся. Замороженное демо. Только показывает данные, ордера не ставит. Логика в закрытом репозитории. Для сотрудничества пишите нам. | Polymarket, Go, Web, VPS | Демо открыто, логика закрыта |
 
-### В разработке
+### Закрытые проекты
 
-Два закрытых проекта находятся в разработке и здесь не предлагаются: [Polymarket Autopilot Strategies Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) и [Крипто-терминал](https://github.com/Episode-lab/Crypto-terminal-demo). На их страницах — обзор и демо со случайными данными.
+| Проект | Что это | Платформа | Лицензия |
+|---|---|---|---|
+| [Crypto-terminal-demo](https://github.com/Episode-lab/Crypto-terminal-demo) | **Крипто-терминал.** Рабочий SaaS-продукт для крипто-трейдеров. Экономит время на ручном разборе графика: вы вводите тикер и горизонт, терминал возвращает готовый торговый сетап с зоной входа, целями и стопом, график и анализ. Многопользовательская система: у каждого пользователя свой баланс кредитов. Работает внутри Telegram как Mini App, ставить ничего не нужно. Встраивается в сообщество как ежедневный бот или бот по расписанию. Инструмент анализа, не финансовый совет. [Демо в браузере](https://episode-lab.github.io/Crypto-terminal-demo/) работает на случайных данных. Напишите нам для сотрудничества. | Telegram Mini App, Python | Код закрыт, демо открыто |
+| [Polymarket-Autopilot-Strategies-Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) | **Polymarket Autopilot Strategies Bot.** Telegram-бот для раундов Polymarket на много пользователей, по умолчанию бумажный режим. В разработке, здесь не предлагается. На странице — обзор. | Telegram, Polymarket | Закрыт, в разработке |
 
 Все проекты, скриншоты и инструкции — на сайте: [episode-lab.github.io](https://episode-lab.github.io).
 

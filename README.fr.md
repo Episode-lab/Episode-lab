@@ -33,9 +33,12 @@
 | [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Une suite de huit indicateurs Pine Script v6 : moyennes mobiles, momentum, supports et résistances, zones d'offre et de demande, blocs d'ordres, flux d'ordres, liquidité, tableau de bord macro et plans de trade avec stop-loss et take-profit. | TradingView | MPL-2.0 |
 | [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.1.** Un tableau de bord visuel pour les manches de 5 minutes BTC Up or Down de Polymarket. Il compare les prix de Bybit, Binance et OKX avec Polymarket et affiche les bougies, les zones de support et de résistance, le carnet d'ordres de Polymarket, les carnets d'ordres des plateformes d'échange et un journal des signaux. Projet de recherche, rien n'est vendu. Démo figée. Elle affiche uniquement des données et ne passe aucun ordre. La logique se trouve dans un dépôt privé. Écrivez-nous pour collaborer. | Polymarket, Go, Web, VPS | Démo ouverte, logique fermée |
 
-### En développement
+### Projets fermés
 
-Deux projets fermés sont en développement et ne sont pas proposés ici : [Polymarket Autopilot Strategies Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) et [Crypto Terminal](https://github.com/Episode-lab/Crypto-terminal-demo). Leurs pages présentent une vue d'ensemble et une démo avec des données aléatoires.
+| Projet | Description | Plateforme | Licence |
+|---|---|---|---|
+| [Crypto-terminal-demo](https://github.com/Episode-lab/Crypto-terminal-demo) | **Crypto Terminal.** Un produit SaaS en service pour les traders crypto. Il économise le temps de l'analyse manuelle des graphiques : vous saisissez un ticker et un horizon, et le terminal renvoie un setup de trade prêt avec une zone d'entrée, des objectifs et un stop, un graphique et une analyse. Un système multi-utilisateur : chaque utilisateur a son propre solde de crédits. Il fonctionne dans Telegram comme Mini App, il n'y a rien à installer. Il s'intègre à une communauté comme bot quotidien ou bot programmé. Un outil d'analyse, pas un conseil financier. La [démo dans le navigateur](https://episode-lab.github.io/Crypto-terminal-demo/) utilise des données aléatoires. Écrivez-nous pour collaborer. | Telegram Mini App, Python | Code fermé, démo ouverte |
+| [Polymarket-Autopilot-Strategies-Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) | **Polymarket Autopilot Strategies Bot.** Un bot Telegram pour les rounds Polymarket, pour de nombreux utilisateurs, en mode papier par défaut. En développement et non proposé ici. La page présente une vue d'ensemble. | Telegram, Polymarket | Fermé, en développement |
 
 Tous les projets, captures d'écran et guides sont sur le site : [episode-lab.github.io](https://episode-lab.github.io).
 
