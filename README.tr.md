@@ -8,7 +8,7 @@
 
 **Biz yazılım geliştiricileriz ve bu sayfada fikirlerimizi paylaşıyoruz.** Kullanışlı araçlar geliştiriyor ve yeni teknolojileri takip ediyoruz: yapay zekâ sohbetleri için bir hub, TV kutuları ve Mac için IPTV oynatıcıları ve piyasa verileri için grafikler. Açık projelerin kodu burada: okuyun, derleyin, geliştirin.
 
-[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · **Türkçe** · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md) · [Site](https://episode-lab.github.io)
+[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · **Türkçe** · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md)
 
 > **Sorumluluk reddi.** Bunlar açık projelerdir; bilgi amaçlı ve kişisel, ticari olmayan kullanım için olduğu gibi ve hiçbir garanti verilmeden yayımlanmıştır. Bunları kendi sorumluluğunuzda kullanırsınız ve nasıl kullandığınızdan siz sorumlusunuz. TradingView betikleri yatırım tavsiyesi değildir.
 
