@@ -45,7 +45,7 @@ Los proyectos abiertos tienen el código fuente completo en sus repositorios. Ca
 
 ## Descargas
 
-- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): extensión de Chrome (zip, instalación manual).
+- [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): extensión de Chrome (zip, instalación manual).
 - [Episode IPTV Player: Episode IPTV 1.2 y Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): archivos APK para Android y DMG para macOS.
 - [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): notas de la versión con capturas de pantalla; la [demo congelada](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) se abre en el navegador, no hay nada que instalar.
 

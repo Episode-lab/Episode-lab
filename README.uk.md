@@ -45,7 +45,7 @@
 
 ## Завантаження
 
-- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): розширення Chrome (zip, встановлення вручну).
+- [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): розширення Chrome (zip, встановлення вручну).
 - [Episode IPTV Player: Episode IPTV 1.2 і Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): файли APK для Android і DMG для macOS.
 - [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): опис релізу зі знімками екрана; [заморожене демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) відкривається в браузері, встановлювати нічого не потрібно.
 

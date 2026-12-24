@@ -45,7 +45,7 @@ Açık projelerin tam kaynak kodu kendi depolarındadır. Her sürüm, içinde n
 
 ## İndirmeler
 
-- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome uzantısı (zip, elle kurulum).
+- [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome uzantısı (zip, elle kurulum).
 - [Episode IPTV Player: Episode IPTV 1.2 ve Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android için APK dosyaları ve macOS için DMG.
 - [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): ekran görüntülü sürüm notları; [dondurulmuş demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) tarayıcıda açılır, kurulacak bir şey yoktur.
 
