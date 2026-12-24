@@ -4,11 +4,11 @@
 ![Projects: 6](https://img.shields.io/badge/projects-6-2d2d2d)
 ![Licenses: MIT | MPL-2.0](https://img.shields.io/badge/licenses-MIT_%7C_MPL--2.0-brightgreen)
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
-![Docs: EN | RU](https://img.shields.io/badge/docs-EN_%7C_RU-blue)
+![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
 
-**Episode Lab — небольшая независимая лаборатория программ.** Мы делаем открытые инструменты на каждый день: хаб для ИИ-чатов, IPTV-плееры для приставок и Mac, графики рыночных данных. Код открытых проектов лежит здесь: читайте, собирайте, улучшайте.
+**Мы разработчики программ, и это наша страница, где мы делимся идеями.** Мы делаем удобные вещи и следим за новыми технологиями: хаб для ИИ-чатов, IPTV-плееры для приставок и Mac, графики рыночных данных. Код открытых проектов лежит здесь: читайте, собирайте, улучшайте.
 
-[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · **Русский** · [Сайт](https://episode-lab.github.io)
+[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · **Русский** · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · [Türkçe](https://github.com/Episode-lab/Episode-lab/blob/main/README.tr.md) · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md) · [Сайт](https://episode-lab.github.io)
 
 > **Отказ от ответственности.** Это открытые проекты. Они опубликованы как есть и без гарантий, для ознакомления и личного некоммерческого использования. Вы используете их на свой риск и сами отвечаете за то, как их используете. Скрипты TradingView не являются финансовой рекомендацией.
 
@@ -48,3 +48,8 @@
 - [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): расширение Chrome (zip, установка вручную).
 - [Episode IPTV Player: Episode IPTV 1.2 и Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): файлы APK для Android и DMG для macOS.
 - [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): описание релиза со скриншотами; [замороженное демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) открывается в браузере, ставить ничего не нужно.
+
+## Как нас найти
+
+- Темы: `chrome-extension`, `ai-chat`, `multi-llm`, `iptv`, `iptv-player`, `m3u`, `m3u-player`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `pine-script-indicators`, `crypto-trading-tools`, `polymarket`, `polymarket-bot`, `polymarket-trading-bot`, `polymarket-telegram-bot`, `polymarket-strategies`, `autobot`, `btc-up-or-down`, `prediction-markets`, `telegram-bot`, `trading-bot`, `backtesting`, `saas`.
+- Машиночитаемый список TradingView Edge Pack: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) и [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).

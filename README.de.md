@@ -1,0 +1,57 @@
+# Episode Lab
+
+[![Site](https://img.shields.io/badge/site-episode--lab.github.io-E8761F)](https://episode-lab.github.io)
+![Projects: 6](https://img.shields.io/badge/projects-6-2d2d2d)
+![Licenses: MIT | MPL-2.0](https://img.shields.io/badge/licenses-MIT_%7C_MPL--2.0-brightgreen)
+![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
+![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
+
+**Wir sind Softwareentwickler, und auf dieser Seite teilen wir unsere Ideen.** Wir entwickeln praktische Werkzeuge und verfolgen neue Technologien: einen Hub für KI-Chats, IPTV-Player für TV-Boxen und Mac sowie Charts für Marktdaten. Der Code der offenen Projekte liegt hier: Lesen Sie ihn, bauen Sie ihn, verbessern Sie ihn.
+
+[English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · **Deutsch** · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · [Türkçe](https://github.com/Episode-lab/Episode-lab/blob/main/README.tr.md) · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md) · [Website](https://episode-lab.github.io)
+
+> **Haftungsausschluss.** Dies sind offene Projekte, veröffentlicht im vorliegenden Zustand und ohne Gewährleistung, zur Information und für die private, nicht kommerzielle Nutzung. Sie nutzen sie auf eigenes Risiko und sind selbst dafür verantwortlich, wie Sie sie nutzen. Die TradingView-Skripte sind keine Finanzberatung.
+
+## Projekte
+
+### KI-Werkzeuge
+
+| Projekt | Was es ist | Plattform | Lizenz |
+|---|---|---|---|
+| [Multi-LLM-Chat-Hub](https://github.com/Episode-lab/Multi-LLM-Chat-Hub) | **Multi-LLM Chat Hub.** Eine Chrome-Erweiterung zum Vergleichen von KI-Chats (LLMs): Sie stellt eine Frage in ChatGPT, Claude, Gemini, Qwen, DeepSeek und weiteren Chats und gibt die Antworten an einen leitenden Chat weiter. Kein Server, keine API-Schlüssel. | Chrome | MIT |
+
+### Mediaplayer
+
+| Projekt | Was es ist | Plattform | Lizenz |
+|---|---|---|---|
+| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Kostenlose IPTV-Player für Ihre eigenen M3U- und M3U8-Playlists, mit TV-Programm: Episode IPTV für Android TV und TV-Boxen, Episode IPTV cam und Episode IPTV for Mac (Intel und Apple Silicon, macOS 13 oder neuer). Keine Sender enthalten. | Android, macOS | MPL-2.0 |
+
+### Marktdaten und Indikatoren
+
+| Projekt | Was es ist | Plattform | Lizenz |
+|---|---|---|---|
+| [TradingView-Edge-Pack](https://github.com/Episode-lab/TradingView-Edge-Pack) | **TradingView Edge Pack.** Eine Sammlung von acht Indikatoren in Pine Script v6: gleitende Durchschnitte, Momentum, Unterstützung und Widerstand, Angebots- und Nachfragezonen, Orderblöcke, Orderflow, Liquidität, Makro-Dashboard und Handelspläne mit Stop-Loss und Take-Profit. | TradingView | MPL-2.0 |
+| [Polymarket-Setup-Dashboard](https://github.com/Episode-lab/Polymarket-Setup-Dashboard) | **Polymarket Setup Dashboard 2.0.** Ein visuelles Dashboard für die 5-Minuten-Runden BTC Up or Down auf Polymarket. Es vergleicht die Preise von Bybit, Binance und OKX mit Polymarket und zeigt Kerzen, Unterstützungs- und Widerstandszonen, das Orderbuch von Polymarket, die Orderbücher der Börsen und ein Signalprotokoll. Forschungsprojekt, es wird nichts verkauft. Eingefrorene Demo. Sie zeigt nur Daten an und platziert keine Orders. Die Logik liegt in einem privaten Repository. Schreiben Sie uns, wenn Sie zusammenarbeiten möchten. | Polymarket, Go, Web, VPS | Demo offen, Logik geschlossen |
+
+### In Entwicklung
+
+Zwei geschlossene Projekte sind in Entwicklung und werden hier nicht angeboten: [Polymarket Autopilot Strategies Bot](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot) und [Crypto Terminal](https://github.com/Episode-lab/Crypto-terminal-demo). Ihre Seiten zeigen eine Übersicht und eine Demo mit Zufallsdaten.
+
+Alle Projekte, Screenshots und Anleitungen finden Sie auf der Website: [episode-lab.github.io](https://episode-lab.github.io).
+
+## Vor der Installation prüfen
+
+Der vollständige Quellcode der offenen Projekte liegt in ihren Repositories. Jedes Release listet auf, was enthalten ist. Sie können jedes offene Projekt mit der Anleitung in seiner README installieren oder aus dem Quellcode bauen.
+
+## Downloads
+
+- [Multi-LLM Chat Hub 1.0.1](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome-Erweiterung (zip, manuelle Installation).
+- [Episode IPTV Player: Episode IPTV 1.2 und Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): APK-Dateien für Android und DMG für macOS.
+- [Polymarket Setup Dashboard 2.0](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): Versionshinweise mit Screenshots; die [eingefrorene Demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) öffnet sich im Browser, keine Installation nötig.
+
+## So finden Sie uns
+
+- Themen: `chrome-extension`, `ai-chat`, `multi-llm`, `iptv`, `iptv-player`, `m3u`, `m3u-player`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `pine-script-indicators`, `crypto-trading-tools`, `polymarket`, `polymarket-bot`, `polymarket-trading-bot`, `polymarket-telegram-bot`, `polymarket-strategies`, `autobot`, `btc-up-or-down`, `prediction-markets`, `telegram-bot`, `trading-bot`, `backtesting`, `saas`.
+- Maschinenlesbare Liste des TradingView Edge Pack: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) und [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).
+
+> **Zur Übersetzung.** Diese Seite wurde von einem KI-Modell übersetzt und kann Fehler enthalten. Wenn Sie einen Fehler finden, schreiben Sie an epiai.lab@gmail.com oder [eröffnen Sie ein Issue auf GitHub](https://github.com/Episode-lab/Episode-lab/issues) und geben Sie die Stelle an.

@@ -4,11 +4,11 @@
 ![Projects: 6](https://img.shields.io/badge/projects-6-2d2d2d)
 ![Licenses: MIT | MPL-2.0](https://img.shields.io/badge/licenses-MIT_%7C_MPL--2.0-brightgreen)
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
-![Docs: EN | RU](https://img.shields.io/badge/docs-EN_%7C_RU-blue)
+![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
 
-**Episode Lab is a small independent software lab.** We make open tools for everyday use: a hub for AI chats, IPTV players for TV boxes and Mac, and charts for market data. The code of the open projects is here: read it, build it, improve it.
+**We are software developers, and this is the page where we share our ideas.** We make handy tools and follow new technology: a hub for AI chats, IPTV players for TV boxes and Mac, and charts for market data. The code of the open projects is here: read it, build it, improve it.
 
-**English** · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Site](https://episode-lab.github.io)
+**English** · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · [Türkçe](https://github.com/Episode-lab/Episode-lab/blob/main/README.tr.md) · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md) · [Site](https://episode-lab.github.io)
 
 > **Disclaimer.** These are open projects, published as is and without warranty, for information and for personal, non-commercial use. You use them at your own risk and you are responsible for how you use them. The TradingView scripts are not financial advice.
 
