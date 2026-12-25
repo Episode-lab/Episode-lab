@@ -6,7 +6,7 @@
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
 ![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
 
-**Biz yazılım geliştiricileriz ve bu sayfada fikirlerimizi paylaşıyoruz.** Kullanışlı araçlar geliştiriyor ve yeni teknolojileri takip ediyoruz: yapay zekâ sohbetleri için bir hub, TV kutuları ve Mac için IPTV oynatıcıları ve piyasa verileri için grafikler. Açık projelerin kodu burada: okuyun, derleyin, geliştirin.
+**Biz yazılım geliştiricileriz ve bu sayfada fikirlerimizi paylaşıyoruz.** Kullanışlı araçlar geliştiriyor ve yeni teknolojileri takip ediyoruz: yapay zekâ sohbetleri için bir hub, TV kutuları, Mac, Windows ve Linux için bir IPTV oynatıcı ve piyasa verileri için grafikler. Açık projelerin kodu burada: okuyun, derleyin, geliştirin.
 
 [English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · **Türkçe** · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md)
 
@@ -24,7 +24,7 @@
 
 | Proje | Nedir | Platform | Lisans |
 |---|---|---|---|
-| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Kendi M3U ve M3U8 oynatma listeleriniz için TV rehberli ücretsiz IPTV oynatıcıları: Android TV ve TV kutuları için Episode IPTV, Episode IPTV cam ve Episode IPTV for Mac (Intel ve Apple Silicon, macOS 13 veya üzeri). Kanal içermez. | Android, macOS | MPL-2.0 |
+| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Kendi M3U ve M3U8 oynatma listeleriniz için TV rehberli ve kamera pencereli ücretsiz IPTV oynatıcı. Tek uygulama, Episode IPTV: Android TV, TV kutuları ve telefonlar için, Mac için (Intel ve Apple Silicon, macOS 13 veya üzeri), Windows için (10 ve 11, x64) ve Linux için (Ubuntu, Debian, x86-64). Yedi arayüz dili. Kanal içermez. | Android, macOS, Windows, Linux | MPL-2.0 |
 
 ### Piyasa verileri ve indikatörler
 
@@ -49,7 +49,7 @@ Açık projelerin tam kaynak kodu kendi depolarındadır. Her sürüm, içinde n
 ## İndirmeler
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome uzantısı (zip, elle kurulum).
-- [Episode IPTV Player: Episode IPTV 1.2 ve Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android için APK dosyaları ve macOS için DMG.
+- [Episode IPTV Player 1.3](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): Android için APK, macOS için DMG, Windows için MSI ve Linux için DEB.
 - [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): ekran görüntülü sürüm notları; [dondurulmuş demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) tarayıcıda açılır, kurulacak bir şey yoktur.
 
 ## Bizi bulun

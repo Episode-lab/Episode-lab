@@ -6,7 +6,7 @@
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
 ![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
 
-**Ми розробники програм, і це наша сторінка, де ми ділимося ідеями.** Ми робимо зручні речі та стежимо за новими технологіями: хаб для ШІ-чатів, IPTV-плеєри для приставок і Mac, графіки ринкових даних. Код відкритих проєктів лежить тут: читайте, збирайте, покращуйте.
+**Ми розробники програм, і це наша сторінка, де ми ділимося ідеями.** Ми робимо зручні речі та стежимо за новими технологіями: хаб для ШІ-чатів, IPTV-плеєр для приставок, Mac, Windows і Linux, графіки ринкових даних. Код відкритих проєктів лежить тут: читайте, збирайте, покращуйте.
 
 [English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · **Українська** · [Deutsch](https://github.com/Episode-lab/Episode-lab/blob/main/README.de.md) · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · [Türkçe](https://github.com/Episode-lab/Episode-lab/blob/main/README.tr.md) · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md)
 
@@ -24,7 +24,7 @@
 
 | Проєкт | Що це | Платформа | Ліцензія |
 |---|---|---|---|
-| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Безкоштовні IPTV-плеєри для ваших списків M3U і M3U8 з телепрограмою: Episode IPTV для Android TV і приставок, Episode IPTV cam та Episode IPTV for Mac (Intel і Apple Silicon, macOS 13 або новіша). Каналів немає. | Android, macOS | MPL-2.0 |
+| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Безкоштовний IPTV-плеєр для ваших списків M3U і M3U8 з телепрограмою та вікном камери. Один застосунок, Episode IPTV: для Android TV, приставок і телефонів, для Mac (Intel і Apple Silicon, macOS 13 або новіша), для Windows (10 і 11, x64) і для Linux (Ubuntu, Debian, x86-64). Сім мов інтерфейсу. Каналів немає. | Android, macOS, Windows, Linux | MPL-2.0 |
 
 ### Ринкові дані та індикатори
 
@@ -49,7 +49,7 @@
 ## Завантаження
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): розширення Chrome (zip, встановлення вручну).
-- [Episode IPTV Player: Episode IPTV 1.2 і Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): файли APK для Android і DMG для macOS.
+- [Episode IPTV Player 1.3](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): APK для Android, DMG для macOS, MSI для Windows і DEB для Linux.
 - [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): опис релізу зі знімками екрана; [заморожене демо](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) відкривається в браузері, встановлювати нічого не потрібно.
 
 ## Як нас знайти

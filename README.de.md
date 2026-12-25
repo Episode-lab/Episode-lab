@@ -6,7 +6,7 @@
 ![Code: Go | Python | Kotlin | Swift | JavaScript | Pine Script](https://img.shields.io/badge/code-Go_%7C_Python_%7C_Kotlin_%7C_Swift_%7C_JavaScript_%7C_Pine_Script-00ADD8)
 ![Docs: EN | RU | UK | DE | FR | TR | ES](https://img.shields.io/badge/docs-EN_%7C_RU_%7C_UK_%7C_DE_%7C_FR_%7C_TR_%7C_ES-blue)
 
-**Wir sind Softwareentwickler, und auf dieser Seite teilen wir unsere Ideen.** Wir entwickeln praktische Werkzeuge und verfolgen neue Technologien: einen Hub für KI-Chats, IPTV-Player für TV-Boxen und Mac sowie Charts für Marktdaten. Der Code der offenen Projekte liegt hier: Lesen Sie ihn, bauen Sie ihn, verbessern Sie ihn.
+**Wir sind Softwareentwickler, und auf dieser Seite teilen wir unsere Ideen.** Wir entwickeln praktische Werkzeuge und verfolgen neue Technologien: einen Hub für KI-Chats, einen IPTV-Player für TV-Boxen, Mac, Windows und Linux sowie Charts für Marktdaten. Der Code der offenen Projekte liegt hier: Lesen Sie ihn, bauen Sie ihn, verbessern Sie ihn.
 
 [English](https://github.com/Episode-lab/Episode-lab/blob/main/README.md) · [Русский](https://github.com/Episode-lab/Episode-lab/blob/main/README.ru.md) · [Українська](https://github.com/Episode-lab/Episode-lab/blob/main/README.uk.md) · **Deutsch** · [Français](https://github.com/Episode-lab/Episode-lab/blob/main/README.fr.md) · [Türkçe](https://github.com/Episode-lab/Episode-lab/blob/main/README.tr.md) · [Español](https://github.com/Episode-lab/Episode-lab/blob/main/README.es.md)
 
@@ -24,7 +24,7 @@
 
 | Projekt | Was es ist | Plattform | Lizenz |
 |---|---|---|---|
-| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Kostenlose IPTV-Player für Ihre eigenen M3U- und M3U8-Playlists, mit TV-Programm: Episode IPTV für Android TV und TV-Boxen, Episode IPTV cam und Episode IPTV for Mac (Intel und Apple Silicon, macOS 13 oder neuer). Keine Sender enthalten. | Android, macOS | MPL-2.0 |
+| [Episode-IPTV-Player](https://github.com/Episode-lab/Episode-IPTV-Player) | **Episode IPTV Player.** Kostenloser IPTV-Player für Ihre eigenen M3U- und M3U8-Playlists, mit TV-Programm und Kamerafenster. Eine App, Episode IPTV: für Android TV, TV-Boxen und Smartphones, für Mac (Intel und Apple Silicon, macOS 13 oder neuer), für Windows (10 und 11, x64) und für Linux (Ubuntu, Debian, x86-64). Sieben Sprachen der Oberfläche. Keine Sender enthalten. | Android, macOS, Windows, Linux | MPL-2.0 |
 
 ### Marktdaten und Indikatoren
 
@@ -49,7 +49,7 @@ Der vollständige Quellcode der offenen Projekte liegt in ihren Repositories. Je
 ## Downloads
 
 - [Multi-LLM Chat Hub 1.0.2](https://github.com/Episode-lab/Multi-LLM-Chat-Hub/releases/latest): Chrome-Erweiterung (zip, manuelle Installation).
-- [Episode IPTV Player: Episode IPTV 1.2 und Episode IPTV for Mac 1.2.0](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): APK-Dateien für Android und DMG für macOS.
+- [Episode IPTV Player 1.3](https://github.com/Episode-lab/Episode-IPTV-Player/releases/latest): APK für Android, DMG für macOS, MSI für Windows und DEB für Linux.
 - [Polymarket Setup Dashboard 2.1](https://github.com/Episode-lab/Polymarket-Setup-Dashboard/releases/latest): Versionshinweise mit Screenshots; die [eingefrorene Demo](https://episode-lab.github.io/Polymarket-Setup-Dashboard/) öffnet sich im Browser, keine Installation nötig.
 
 ## So finden Sie uns
