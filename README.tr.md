@@ -56,6 +56,7 @@ Açık projelerin tam kaynak kodu kendi depolarındadır. Her sürüm, içinde n
 
 - Konular: `chrome-extension`, `ai-chat`, `multi-llm`, `iptv`, `iptv-player`, `m3u`, `m3u-player`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `pine-script-indicators`, `crypto-trading-tools`, `polymarket`, `polymarket-bot`, `polymarket-trading-bot`, `polymarket-telegram-bot`, `polymarket-strategies`, `autobot`, `btc-up-or-down`, `prediction-markets`, `telegram-bot`, `trading-bot`, `backtesting`, `saas`.
 - TradingView Edge Pack'in makine tarafından okunabilir listesi: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) ve [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).
+- X: [@EpisodeLab](https://x.com/EpisodeLab).
 - 4PDA (Rusça forum): [Episode Lab profili](https://4pda.to/forum/index.php?showuser=12710868), konular: [Episode IPTV](https://4pda.to/forum/index.php?showtopic=1132408) ve [Multi-LLM Chat Hub](https://4pda.to/forum/index.php?showtopic=1132410).
 
 > **Çeviri hakkında.** Bu sayfa bir yapay zekâ modeli tarafından çevrilmiştir ve hata içerebilir. Bir hata fark ederseniz epiai.lab@gmail.com adresine yazın veya [GitHub'da bir kayıt açın](https://github.com/Episode-lab/Episode-lab/issues) ve hatanın yerini belirtin.
