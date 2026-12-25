@@ -56,5 +56,6 @@
 
 - Теми: `chrome-extension`, `ai-chat`, `multi-llm`, `iptv`, `iptv-player`, `m3u`, `m3u-player`, `android-tv`, `macos`, `tradingview`, `pine-script`, `order-flow`, `support-resistance`, `pine-script-indicators`, `crypto-trading-tools`, `polymarket`, `polymarket-bot`, `polymarket-trading-bot`, `polymarket-telegram-bot`, `polymarket-strategies`, `autobot`, `btc-up-or-down`, `prediction-markets`, `telegram-bot`, `trading-bot`, `backtesting`, `saas`.
 - Машиночитний список TradingView Edge Pack: [scripts.json](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/scripts.json) і [llms.txt](https://github.com/Episode-lab/TradingView-Edge-Pack/blob/main/llms.txt).
+- 4PDA (форум російською мовою): [профіль Episode Lab](https://4pda.to/forum/index.php?showuser=12710868), теми [Episode IPTV](https://4pda.to/forum/index.php?showtopic=1132408) і [Multi-LLM Chat Hub](https://4pda.to/forum/index.php?showtopic=1132410).
 
 > **Про переклад.** Цю сторінку переклала модель. У тексті можливі помилки. Якщо ви помітили помилку, напишіть на epiai.lab@gmail.com або [відкрийте звернення на GitHub](https://github.com/Episode-lab/Episode-lab/issues) і вкажіть, де вона.
